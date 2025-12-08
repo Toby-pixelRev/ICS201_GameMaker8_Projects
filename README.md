@@ -1,1 +1,1 @@
-# High_School_Projects
+# High School Projects Repository
