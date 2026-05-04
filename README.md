@@ -1,9 +1,9 @@
-# High School Projects Repository (2020-2021)
+# Grade 10 High School Projects Repository (February 2020 - June 2020)
 
 ## **Project Information**
 
 ### **Overview**
-This project contains a detailed collection of every programming project I created in during high school education, with each sub-directory containing its own README with a detailed list of each project.
+This project contains a detailed collection of every programming project I created in during my high school education inmy sophomore year.
 
 
 ### **Project Contributor(s)**
