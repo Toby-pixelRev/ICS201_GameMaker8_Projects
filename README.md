@@ -3,7 +3,7 @@
 ## **Project Information**
 
 ### **Overview**
-This project contains a detailed collection of every programming project I created in during my high school education inmy sophomore year.
+This project contains a detailed collection of every programming project I created in during my Grade 10 high school education.
 
 
 ### **Project Contributor(s)**
