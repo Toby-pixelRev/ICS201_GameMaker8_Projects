@@ -1,4 +1,4 @@
-# Grade 10 High School Projects Repository (February 2020 - June 2020)
+# High School Projects Repository (February 2020 - June 2020)
 
 ## **Project Information**
 
