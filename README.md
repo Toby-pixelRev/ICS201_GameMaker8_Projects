@@ -11,7 +11,7 @@ This project contains a detailed collection of every video game project I create
 ## Videogame Projects
 
 | ***Project Title*** | ***Project Description*** |
-|-------|-------|-------|-------|
+|-------|-------|
 | ***ICS201-01: Catch The Clown Game*** | *TBA* |
 | ***ICS201-01: Enchanted Game*** | *TBA* |
 | ***ICS201-01: Princess Platform Game*** | *TBA* |
